@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f6f7f2">
+    <title>Form &amp; Field | Everyday Goods</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/styles.css">
+    <script src="/app.js" defer></script>
+  </head>
+  <body>
+    <div class="announcement">Good things for the everyday <span aria-hidden="true">&#8226;</span> Thoughtfully chosen, easy to live with</div>
+    <header class="site-header">
+      <a class="wordmark" href="#top" aria-label="Form and Field home">
+        <span class="wordmark-mark" aria-hidden="true">F<span>&amp;</span>F</span>
+        <span>FORM <i>&amp;</i> FIELD</span>
+      </a>
+      <nav class="main-nav" id="category-nav" aria-label="Shop categories"></nav>
+      <button class="cart-jump" id="cart-jump" type="button" aria-label="View shopping bag">
+        <span class="bag-icon" aria-hidden="true"></span>
+        <span>Bag</span>
+        <span class="cart-count" id="cart-count" aria-live="polite">0</span>
+      </button>
+    </header>
+
+    <main id="top">
+      <section class="intro" aria-labelledby="intro-title">
+        <div class="intro-copy">
+          <p class="eyebrow"><span class="eyebrow-dot"></span> THE LITTLE THINGS, WELL MADE</p>
+          <h1 id="intro-title">Make room for <em>everyday good.</em></h1>
+          <p class="intro-text">Useful, lovely things for the rituals that make a day yours.</p>
+          <a class="shop-link" href="#shop">Explore the collection <span aria-hidden="true">&#8595;</span></a>
+        </div>
+        <div class="intro-image-wrap">
+          <img class="intro-image" src="https://images.unsplash.com/photo-1490312278390-ab64016e0aa9?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" alt="A calm, sunlit living space with considered everyday objects">
+          <span class="image-note"><span class="note-star" aria-hidden="true">&#10022;</span> MADE TO BE USED</span>
+          <span class="intro-index">01 / THE GOOD EDIT</span>
+        </div>
+      </section>
+
+      <section class="shop-section" id="shop" aria-labelledby="shop-title">
+        <div class="shop-heading">
+          <div>
+            <p class="eyebrow">A FEW OF OUR FAVORITES</p>
+            <h2 id="shop-title">The good edit<span class="heading-period">.</span></h2>
+          </div>
+          <label class="sort-control" for="sort-select">
+            <span>Sort by</span>
+            <select id="sort-select" aria-label="Sort products">
+              <option value="featured">Featured</option>
+              <option value="price-low">Price: low to high</option>
+              <option value="price-high">Price: high to low</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="shop-tools">
+          <div class="filter-list" id="filter-list" role="group" aria-label="Filter by category"></div>
+          <label class="search-box">
+            <span class="search-icon" aria-hidden="true"></span>
+            <input id="search-input" type="search" placeholder="Find something lovely" autocomplete="off" aria-label="Search products">
+          </label>
+        </div>
+
+        <div class="shop-layout">
+          <div class="product-area">
+            <p class="result-count" id="result-count" aria-live="polite"></p>
+            <div class="product-grid" id="product-grid" aria-live="polite">
+              <p class="loading-message">Gathering the good things...</p>
+            </div>
+            <p class="catalog-error" id="catalog-error" role="alert" hidden></p>
+          </div>
+
+          <aside class="cart-panel" id="cart-panel" aria-labelledby="cart-title">
+            <div class="cart-heading">
+              <div>
+                <p class="eyebrow">YOUR SHORTLIST</p>
+                <h2 id="cart-title">The bag <span class="bag-count-label" id="bag-count-label">(0)</span></h2>
+              </div>
+              <span class="cart-spark" aria-hidden="true">&#10022;</span>
+            </div>
+            <div class="cart-items" id="cart-items" aria-live="polite">
+              <div class="empty-cart">
+                <span class="empty-icon" aria-hidden="true">&#8599;</span>
+                <p>Your bag is taking a little breather.</p>
+                <span>Add something good to get started.</span>
+              </div>
+            </div>
+            <div class="cart-summary" id="cart-summary" hidden>
+              <div class="subtotal-row"><span>Subtotal</span><strong id="cart-subtotal">$0.00</strong></div>
+              <p class="shipping-note">Shipping and taxes calculated at checkout.</p>
+            </div>
+            <button class="checkout-button" id="checkout-button" type="button" disabled>Just browsing <span aria-hidden="true">&#8594;</span></button>
+            <p class="cart-footnote">A demo bag, no checkout just yet.</p>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="footer-mark" href="#top">FORM <i>&amp;</i> FIELD</a>
+      <span>A small collection for a fuller everyday.</span>
+      <a href="#top" class="back-to-top">Back to top &#8593;</a>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,50 @@
+[
+  {
+    "id": "pour-over-set",
+    "name": "Stoneware Pour-Over Set",
+    "category": "Kitchen",
+    "description": "A glazed ceramic dripper and matching cup for a slower morning ritual.",
+    "price": 48.00,
+    "image": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=85"
+  },
+  {
+    "id": "everyday-tote",
+    "name": "Everyday Canvas Tote",
+    "category": "Accessories",
+    "description": "A sturdy, roomy carryall made for market runs and everyday detours.",
+    "price": 32.00,
+    "image": "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=900&q=85"
+  },
+  {
+    "id": "arc-desk-lamp",
+    "name": "Arc Desk Lamp",
+    "category": "Home",
+    "description": "A sculptural task light with a warm glow and a compact footprint.",
+    "price": 86.00,
+    "image": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=900&q=85"
+  },
+  {
+    "id": "glass-water-bottle",
+    "name": "Glass Water Bottle",
+    "category": "Everyday",
+    "description": "A reusable glass bottle with a protective sleeve for life on the move.",
+    "price": 26.00,
+    "image": "https://images.unsplash.com/photo-1602143407151-7111542de6e8?auto=format&fit=crop&w=900&q=85"
+  },
+  {
+    "id": "linen-table-runner",
+    "name": "Washed Linen Runner",
+    "category": "Home",
+    "description": "Soft, naturally textured linen that makes an ordinary table feel considered.",
+    "price": 54.00,
+    "image": "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=85"
+  },
+  {
+    "id": "indoor-herb-kit",
+    "name": "Windowsill Herb Kit",
+    "category": "Garden",
+    "description": "A simple starter set for growing fresh herbs in a sunny kitchen window.",
+    "price": 38.00,
+    "image": "https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?auto=format&fit=crop&w=900&q=85"
+  }
+]
