@@ -1,4 +1,3 @@
-Init commit for shopping app
 
 # Shopping App Demo
 
